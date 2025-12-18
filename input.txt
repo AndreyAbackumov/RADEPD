@@ -1,0 +1,15 @@
+# DO NOT REMOVE COMMENTS
+# DATA
+happynes_gauss.csv
+# PATH TO MODULES ex. "."
+.
+# IMPLICATION *.py
+implications.py
+# IMPLICATION FUNCTION
+Godela
+# OPERATION *.py
+operations.py
+# OPERATION FUNCTION
+T_F
+# VECTOR OF PERCETAGES p1, p2, ... TO REDUCE 0, 1, 2, 1, 2, 0 
+0,0,0,0,0,1,0,0,0,0,2,15,0
